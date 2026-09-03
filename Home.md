@@ -1,0 +1,7 @@
+Bem-vindo à wiki deste projeto criado no *framework* multiplataforma Flutter.
+
+Produzido por:
+Kevin Cavalcante Silva
+Guilherme Diogo de Moraes
+
+Este projeto tem como temática o filme Deu a Louca na Chapeuzinho Vermelho (2005).

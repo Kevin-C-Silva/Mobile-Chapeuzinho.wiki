@@ -44,4 +44,5 @@ Botão 2: "Curiosidades"
 
 backgroundColor: Colors.blueGrey: Define a cor de fundo cinza-azulado.
 onPressed: Utiliza a função (Navigator.push) para navegar até a página Curiosidades.
+
 child: Text("Curiosidades"): O texto exibido dentro do botão.

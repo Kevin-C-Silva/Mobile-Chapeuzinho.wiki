@@ -1,6 +1,6 @@
 ### Bem-vindo à wiki deste projeto criado no *framework* multiplataforma Flutter.
 
-Produzido por:
+Produzido por: <br>
 Kevin Cavalcante Silva <br>
 Guilherme Diogo de Moraes
 

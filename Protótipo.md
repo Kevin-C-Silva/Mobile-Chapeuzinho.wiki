@@ -1,5 +1,5 @@
-### Análise do projeto Flutter — Deu a Louca na Chapeuzinho
-# Arquivo principal — main.dart
+# Análise do projeto Flutter — Deu a Louca na Chapeuzinho
+## Arquivo principal — main.dart
 
 ### Importações
 import 'package:flutter/material.dart'; <br>
@@ -439,7 +439,7 @@ Secao(
   tamanho: 300,
 )
 
-# Estrutura do Secao
+## Estrutura do Secao
 return Row(
   children: [
     ...

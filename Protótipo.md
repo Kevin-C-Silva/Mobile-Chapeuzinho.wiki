@@ -1,4 +1,4 @@
-* ### Análise do projeto Flutter — Deu a Louca na Chapeuzinho
+### Análise do projeto Flutter — Deu a Louca na Chapeuzinho
 # Arquivo principal — main.dart
 Importações
 import 'package:flutter/material.dart';

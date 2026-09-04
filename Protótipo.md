@@ -707,7 +707,6 @@ O aplicativo começa pelo main.dart, que abre a página inicial. Nela, o usuári
 O widget personalizado Secao organiza a apresentação de imagem + texto, evitando a necessidade de repetir a mesma estrutura de código em diferentes partes do aplicativo.
 
 ### Resumo dos principais elementos utilizados
-* Elemento:	Como foi utilizado no projeto <br>
 * MaterialApp:	Estrutura principal do aplicativo <br>
 * Scaffold:	Estrutura das páginas <br>
 * AppBar:	Barra superior com título e ícone <br>

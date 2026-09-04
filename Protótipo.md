@@ -1,4 +1,7 @@
 # Análise do projeto Flutter — Deu a Louca na Chapeuzinho
+
+Esta página serve para citar e explicar cada elemento utilizado para o desenvolvimento da aplicação.
+
 ## Arquivo principal — main.dart
 
 ### Importações

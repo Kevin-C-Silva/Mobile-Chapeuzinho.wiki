@@ -32,7 +32,10 @@ class MainApp extends StatelessWidget {
 
 MainApp é o widget principal do aplicativo e herda de StatelessWidget, pois não possui informações que precisam ser alteradas durante sua execução. O MaterialApp fornece a estrutura básica de um aplicativo baseado no Material Design do Flutter. debugShowCheckedModeBanner: false remove a faixa "DEBUG" exibida durante o desenvolvimento, enquanto home: PagInicial() define a página inicial do aplicativo.
 
-# Página inicial — PagInicial
+## Página inicial — PagInicial
+
+<img width="1917" height="911" alt="Captura de tela 2026-09-03 235513" src="https://github.com/user-attachments/assets/609cfca2-38ed-4da5-8b1c-0a96d940d536" />
+
 Declaração da classe
 class PagInicial extends StatelessWidget {
   const PagInicial({super.key});
@@ -168,6 +171,9 @@ builder: (context) => const Curiosidades(),
 Nesse caso, o usuário é direcionado para a página Curiosidades.
 
 ## Página Filme
+
+<img width="1917" height="908" alt="Captura de tela 2026-09-03 235522" src="https://github.com/user-attachments/assets/18a81dd6-6712-4491-a201-5cd0365c28d9" />
+
 Importações
 import 'dart:convert';
 import 'package:flutter/material.dart';
@@ -483,6 +489,9 @@ Expanded(
 O segundo Expanded reserva a outra parte do espaço para o texto. Como ambos possuem flex: 1, a área disponível é dividida igualmente entre imagem e texto. O Text apresenta o conteúdo recebido pelo parâmetro texto, com fonte tamanho 16 e cor branca.
 
 ## Página Curiosidades
+
+<img width="1917" height="911" alt="Captura de tela 2026-09-03 235533" src="https://github.com/user-attachments/assets/6b112310-b644-4912-a1cf-c28b0ca93de7" />
+
 Importações
 import 'dart:convert';
 import 'package:flutter/material.dart';

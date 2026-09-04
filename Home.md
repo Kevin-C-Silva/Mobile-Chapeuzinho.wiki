@@ -10,7 +10,7 @@ Este projeto tem como temática o filme Deu a Louca na Chapeuzinho Vermelho (200
 
 # Sobre o filme
 
-Deu A Louca na Chapeuzinho Vermelho é uma animação 3D produzida nas Filipinas e lançada em 2005. A obra foi desenvolvida principalmente para o público infantil e apresenta uma abordagem divertida e diferente dos tradicionais contos de fadas, combinando personagens já conhecidos com elementos modernos e personalidades inesperadas.
+Deu A Louca na Chapeuzinho Vermelho é uma animação 3D produzida nas Filipinas sob a direção de [Cory Edwards](https://www.imdb.com/pt/name/nm0249897/) e lançada em 2005. A obra foi desenvolvida principalmente para o público infantil e apresenta uma abordagem divertida e diferente dos tradicionais contos de fadas, combinando personagens já conhecidos com elementos modernos e personalidades inesperadas.
 
 Ao longo da história, personagens clássicos recebem características completamente diferentes daquelas apresentadas nas versões tradicionais dos contos. Um exemplo é a Vovózinha, que, apesar de sua aparência e personalidade inicialmente convencionais, esconde uma grande paixão por esportes radicais. Outro personagem que ganha uma nova interpretação é o Lobo Mau, que, em vez de ser apenas o vilão da história, trabalha como repórter e se envolve diretamente na investigação dos acontecimentos. Além dos personagens conhecidos, a animação também apresenta figuras originais, como o coelho Boingo, que contribui diretamente para o desenvolvimento da trama.
 

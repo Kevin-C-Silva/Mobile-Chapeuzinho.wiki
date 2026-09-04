@@ -1,4 +1,4 @@
-### Análise do projeto Flutter — Deu a Louca na Chapeuzinho
+* ### Análise do projeto Flutter — Deu a Louca na Chapeuzinho
 # Arquivo principal — main.dart
 Importações
 import 'package:flutter/material.dart';
@@ -707,30 +707,32 @@ O aplicativo começa pelo main.dart, que abre a página inicial. Nela, o usuári
 O widget personalizado Secao organiza a apresentação de imagem + texto, evitando a necessidade de repetir a mesma estrutura de código em diferentes partes do aplicativo.
 
 ### Resumo dos principais elementos utilizados
-Elemento:	Como foi utilizado no projeto <br>
-MaterialApp:	Estrutura principal do aplicativo <br>
-Scaffold:	Estrutura das páginas <br>
-AppBar:	Barra superior com título e ícone <br>
-Column:	Organização vertical dos elementos <br>
-Row:	Organização horizontal <br>
-Center:	Centralização de elementos <br>
-Container:	Criação dos cartões e elementos decorativos <br>
-Text:	Exibição de títulos e informações <br>
-TextStyle:	Formatação dos textos <br>
-ElevatedButton:	Botões da página inicial <br>
-Navigator.push:	Navegação entre páginas <br>
-MaterialPageRoute:	Criação das rotas de navegação <br>
-SingleChildScrollView:	Permite rolagem das páginas <br>
-SizedBox:	Criação de espaçamentos <br>
-Expanded:	Divisão do espaço entre imagem e texto <br>
-Image.asset:	Carregamento das imagens locais <br>
-BoxDecoration:	Fundo, bordas e arredondamento dos cartões <br>
-StatefulWidget:	Páginas que carregam dados do JSON <br>
-StatelessWidget:	Widgets sem estado mutável <br>
-rootBundle.loadString():	Leitura do arquivo JSON <br>
-json.decode():	Conversão do JSON em dados Dart <br>
-setState():	Atualização da interface após carregar o JSON <br>
-map():	Criação dinâmica dos blocos dos personagens <br>
-skip(1):	Ignora a primeira imagem, que é a imagem do filme <br>
-Secao:	Widget personalizado para reutilizar a estrutura imagem + texto <br>
-List<dynamic>:	Armazenamento dos dados provenientes do JSON
+* Elemento:	Como foi utilizado no projeto <br>
+* MaterialApp:	Estrutura principal do aplicativo <br>
+* Scaffold:	Estrutura das páginas <br>
+* AppBar:	Barra superior com título e ícone <br>
+* Column:	Organização vertical dos elementos <br>
+* Row:	Organização horizontal <br>
+* Center:	Centralização de elementos <br>
+* Container:	Criação dos cartões e elementos decorativos <br>
+* Text:	Exibição de títulos e informações <br>
+* TextStyle:	Formatação dos textos <br>
+* ElevatedButton:	Botões da página inicial <br>
+* Navigator.push:	Navegação entre páginas <br>
+* MaterialPageRoute:	Criação das rotas de navegação <br>
+* SingleChildScrollView:	Permite rolagem das páginas <br>
+* SizedBox:	Criação de espaçamentos <br>
+* Expanded:	Divisão do espaço entre imagem e texto <br>
+* Image.asset:	Carregamento das imagens locais <br>
+* BoxDecoration:	Fundo, bordas e arredondamento dos cartões <br>
+* StatefulWidget:	Páginas que carregam dados do JSON <br>
+* StatelessWidget:	Widgets sem estado mutável <br>
+* rootBundle.loadString():	Leitura do arquivo JSON <br>
+* json.decode():	Conversão do JSON em dados Dart <br>
+* setState():	Atualização da interface após carregar o JSON <br>
+* map():	Criação dinâmica dos blocos dos personagens <br>
+* skip(1):	Ignora a primeira imagem, que é a imagem do filme <br>
+* Secao:	Widget personalizado para reutilizar a estrutura imagem + texto <br>
+* List<dynamic>:	Armazenamento dos dados provenientes do JSON
+
+

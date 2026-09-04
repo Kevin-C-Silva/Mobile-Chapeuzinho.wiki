@@ -8,7 +8,7 @@ import 'package:trabalho_chapeuzinho/curiosidades.dart';
 
 package:flutter/material.dart importa os componentes visuais e funcionais do Flutter, como Scaffold, AppBar, Text, Column, Row, ElevatedButton e Colors. filme.dart importa a classe Filme, responsável pela página com as informações do filme e o elenco, enquanto curiosidades.dart importa a classe Curiosidades, responsável pela página de curiosidades. Dessa forma, a página inicial consegue navegar para as outras duas páginas.
 
-# Função main()
+### Função main()
 void main() {
   runApp(const MainApp());
 }
@@ -16,7 +16,7 @@ void main() {
 
 A função main() é o ponto de entrada do aplicativo Flutter e é executada quando o programa é iniciado. runApp() recebe o widget que será a raiz da aplicação, neste caso MainApp(). O const indica que o widget pode ser construído como uma instância constante, pois seus valores não precisam ser modificados.
 
-Classe MainApp
+### Classe MainApp
 class MainApp extends StatelessWidget {
   const MainApp({super.key});
 
@@ -46,7 +46,7 @@ class PagInicial extends StatelessWidget {
 
 A classe PagInicial representa a tela inicial do aplicativo. Ela utiliza StatelessWidget porque não possui informações que precisam ser atualizadas dinamicamente. O método build() constrói a interface visual da página, enquanto BuildContext context fornece informações sobre a posição do widget na árvore de widgets e é utilizado posteriormente na navegação.
 
-# Estrutura principal da página
+### Estrutura principal da página
 return Scaffold(
   backgroundColor: const Color(0xFF1A1A1A),
   appBar: AppBar(
@@ -60,7 +60,7 @@ return Scaffold(
 
 O Scaffold fornece a estrutura visual básica da página e, neste projeto, organiza a cor de fundo, a barra superior (AppBar) e o conteúdo principal (body). backgroundColor define o fundo da tela usando a cor hexadecimal #1A1A1A, um tom de cinza muito escuro.
 
-# Barra superior — AppBar
+### Barra superior — AppBar
 appBar: AppBar(
   leading: const Icon(Icons.movie, color: Colors.white),
   title: const Text(
@@ -73,7 +73,7 @@ appBar: AppBar(
 
 O AppBar cria a barra superior da aplicação. O leading coloca um elemento no lado esquerdo da barra; nesse caso, foi utilizado Icons.movie na cor branca. O title apresenta o nome da aplicação com texto branco e negrito por meio de TextStyle e FontWeight.bold. Já backgroundColor define a cor vermelha escura da barra.
 
-# Organização do conteúdo inicial
+### Organização do conteúdo inicial
 body: Center(
   child: Column(
     children: [
@@ -91,7 +91,7 @@ body: Center(
 
 O body contém o conteúdo principal. Center centraliza o conteúdo na tela, enquanto Column organiza os elementos verticalmente. O SizedBox(height: 40) cria um espaço vertical de 40 pixels antes dos botões. A Row organiza os botões horizontalmente e MainAxisAlignment.spaceEvenly distribui o espaço de maneira uniforme entre eles e as extremidades.
 
-# Botão "Sobre o filme"
+### Botão "Sobre o filme"
 ElevatedButton(
   style: ElevatedButton.styleFrom(
     backgroundColor: Colors.indigo[500],
@@ -130,7 +130,7 @@ Navigator.push(
 
 Navigator.push() adiciona uma nova página à pilha de navegação. context identifica o local atual da aplicação, MaterialPageRoute cria a rota utilizando o padrão do Material Design e Filme() representa a página que será aberta. Assim, ao pressionar "Sobre o filme", o usuário é direcionado para a classe Filme.
 
-# Botão "Curiosidades"
+### Botão "Curiosidades"
 
 O segundo botão possui praticamente a mesma estrutura visual do primeiro:
 
@@ -183,7 +183,7 @@ import 'package:trabalho_chapeuzinho/secao.dart';
 
 dart:convert é utilizado para converter o conteúdo JSON em estruturas que o Dart consegue manipular. material.dart disponibiliza os widgets visuais do Flutter, services.dart permite acessar o arquivo JSON armazenado nos assets através do rootBundle e secao.dart importa o widget personalizado Secao.
 
-# Classe Filme
+### Classe Filme
 class Filme extends StatefulWidget {
   const Filme({super.key});
 
@@ -212,7 +212,7 @@ void initState() {
 
 initState() é executado quando o StatefulWidget é inicializado. Nesse projeto, ele chama readJson(), fazendo com que o arquivo JSON comece a ser carregado assim que a página é aberta.
 
-# Leitura do JSON
+### Leitura do JSON
 Future<void> readJson() async {
   final String response =
       await rootBundle.loadString('assets/midias.json');
@@ -230,7 +230,7 @@ Esse é um dos principais trechos do projeto, pois o método readJson() é respo
 
 Future<void> indica que o método executa uma operação que pode ser concluída posteriormente, enquanto async permite executar operações assíncronas. rootBundle.loadString() carrega o arquivo assets/midias.json e armazena seu conteúdo como uma String. Em seguida, json.decode(response) converte o texto JSON em uma estrutura que pode ser manipulada pelo Dart. Por fim, setState() atualiza as listas imagens e conteudo e faz o Flutter reconstruir a interface para apresentar os dados carregados.
 
-# Indicador de carregamento
+### Indicador de carregamento
 if (conteudo.isEmpty || imagens.isEmpty) {
   return const Scaffold(
     backgroundColor: Color(0xFF1A1A1A),
@@ -243,13 +243,13 @@ if (conteudo.isEmpty || imagens.isEmpty) {
 
 Esse trecho verifica se os dados ainda não foram carregados. A condição conteudo.isEmpty || imagens.isEmpty verifica se uma das listas está vazia. Enquanto isso acontece, é exibido um CircularProgressIndicator, que apresenta um círculo vermelho de carregamento ao usuário.
 
-# Seleção do conteúdo
+### Seleção do conteúdo
 final txtConteudo = conteudo[0];
 
 
 O projeto utiliza índices para acessar os diferentes conteúdos armazenados no JSON. O índice 0 corresponde à Ficha técnica, portanto txtConteudo passa a representar esse objeto específico. Dessa forma, é possível acessar txtConteudo['titulo'] e txtConteudo['texto'].
 
-# Estrutura da página Filme
+### Estrutura da página Filme
 return Scaffold(
   backgroundColor: Color(0xFF1A1A1A),
 
@@ -282,7 +282,7 @@ body: SingleChildScrollView(
 
 O SingleChildScrollView permite rolar a página quando seu conteúdo ultrapassa o espaço disponível. padding: EdgeInsets.all(16) cria um espaço de 16 pixels entre o conteúdo e as bordas da tela. Dentro dele, um Column organiza os elementos verticalmente.
 
-# Título "Ficha técnica"
+### Título "Ficha técnica"
 Center(
   child: Text(
     txtConteudo['titulo'],
@@ -297,7 +297,7 @@ Center(
 
 O Text apresenta o título armazenado no JSON. Como txtConteudo representa o primeiro objeto de conteudo, txtConteudo['titulo'] retorna "Ficha técnica". O Center centraliza o título, enquanto o TextStyle define a cor branca, tamanho 30 e negrito.
 
-# Linha decorativa
+### Linha decorativa
 Center(
   child: Container(
     height: 4,
@@ -312,7 +312,7 @@ Center(
 
 Esse Container possui função puramente decorativa e cria uma pequena linha vermelha abaixo do título. height: 4 define sua altura, width: 80 define sua largura e borderRadius arredonda suas extremidades.
 
-# Cartão da ficha técnica
+### Cartão da ficha técnica
 Container(
   width: double.infinity,
   padding: EdgeInsets.all(12),
@@ -336,7 +336,7 @@ Esse Container funciona como um cartão visual para apresentar a ficha técnica.
 
 O conteúdo é fornecido pelo widget personalizado Secao. A imagem é obtida por imagens[0]['endereco'], sendo o índice 0 correspondente à imagem filme.jpg. O texto vem de txtConteudo['texto'] e o tamanho da imagem é definido como 300.
 
-# Título do elenco
+### Título do elenco
 Center(
   child: Text(
     conteudo[1]['titulo'],
@@ -351,7 +351,7 @@ Center(
 
 O índice 1 da lista conteudo corresponde ao objeto Elenco no JSON. Por isso, conteudo[1]['titulo'] retorna "Elenco". O título é centralizado e recebe tamanho 26, cor branca e negrito.
 
-# Geração dinâmica dos personagens
+### Geração dinâmica dos personagens
 if (imagens.isNotEmpty)
   ...imagens.skip(1).map((personagem) {
     return Center(
@@ -378,7 +378,7 @@ Esse é outro dos trechos mais importantes do projeto. Em vez de criar manualmen
 
 imagens.isNotEmpty verifica se a lista possui algum elemento. imagens.skip(1) ignora o primeiro item, pois o índice 0 corresponde à imagem filme.jpg, enquanto os itens seguintes correspondem aos personagens. O map() percorre cada personagem e cria um widget para ele. Dessa maneira, se um novo personagem for adicionado ao JSON, ele poderá aparecer automaticamente na página. O operador ... permite inserir todos os widgets gerados pelo map() dentro da lista children do Column.
 
-# Bloco visual de cada personagem
+### Bloco visual de cada personagem
 Center(
   child: Container(
     width: 1000,
@@ -402,7 +402,7 @@ Cada personagem é apresentado dentro de um Container. Center centraliza o bloco
 
 A imagem é obtida através de personagem['endereco'], enquanto a descrição é obtida por personagem['legenda'].
 
-# Widget personalizado — Secao (Seção)
+## Widget personalizado — Secao (Seção)
 Importação
 import 'package:flutter/material.dart';
 
@@ -418,7 +418,7 @@ class Secao extends StatelessWidget {
 
 Secao é um widget personalizado criado para evitar a repetição da estrutura de imagem + texto. Ele recebe três informações: endereco, que contém os caminhos das imagens; texto, que será exibido ao lado da imagem; e tamanho, que define a altura da imagem. O uso de final significa que esses valores não são alterados depois que o widget é criado.
 
-Construtor
+### Construtor
 const Secao({
   super.key,
   required this.endereco,
@@ -447,7 +447,7 @@ return Row(
 
 O Row organiza os elementos horizontalmente. A intenção é apresentar a imagem de um lado e o texto do outro.
 
-# Área das imagens
+### Área das imagens
 Expanded(
   flex: 1,
   child: Row(
@@ -468,7 +468,7 @@ O primeiro Expanded reserva uma parte do espaço horizontal para as imagens. fle
 
 Como as imagens são locais e estão dentro da pasta assets, é utilizado Image.asset() em vez de Image.network(). A propriedade height recebe o valor passado para o widget, sendo 300 para a ficha técnica e 100 para os personagens. BoxFit.fitHeight dimensiona a imagem de acordo com sua altura, mantendo sua proporção.
 
-# Espaçamento e área do texto
+### Espaçamento e área do texto
 const SizedBox(width: 10),
 
 
@@ -501,7 +501,7 @@ import 'package:trabalho_chapeuzinho/secao.dart';
 
 As importações são praticamente as mesmas da página Filme. Elas permitem interpretar o JSON, carregar o arquivo dos assets, utilizar os widgets do Flutter e utilizar o widget personalizado Secao.
 
-# Estrutura inicial
+### Estrutura inicial
 class Curiosidades extends StatefulWidget {
   const Curiosidades({super.key});
 
@@ -512,7 +512,7 @@ class Curiosidades extends StatefulWidget {
 
 A página utiliza StatefulWidget porque também precisa carregar os dados do JSON de maneira assíncrona.
 
-# Armazenamento dos dados
+### Armazenamento dos dados
 class _CuriosidadesState extends State<Curiosidades> {
   List<dynamic> imagens = [];
   List<dynamic> conteudo = [];
@@ -520,7 +520,7 @@ class _CuriosidadesState extends State<Curiosidades> {
 
 Assim como na página Filme, são utilizadas duas listas: imagens, que armazena os caminhos e informações das imagens, e conteudo, que armazena textos e títulos.
 
-# Carregamento do JSON
+### Carregamento do JSON
 @override
 void initState() {
   super.initState();
@@ -530,7 +530,7 @@ void initState() {
 
 Quando a página é criada, initState() chama readJson() para carregar os dados.
 
-# Método readJson()
+### Método readJson()
 Future<void> readJson() async {
   final String response =
       await rootBundle.loadString('assets/midias.json');
@@ -546,7 +546,7 @@ Future<void> readJson() async {
 
 Esse método possui a mesma função da página Filme: abre o arquivo midias.json, lê seu conteúdo, converte o JSON, obtém as listas imagens e conteudo e atualiza o estado da página.
 
-# Verificação do carregamento
+### Verificação do carregamento
 if (conteudo.isEmpty || imagens.isEmpty) {
   return const Scaffold(
     backgroundColor: Color(0xFF1A1A1A),
@@ -559,13 +559,13 @@ if (conteudo.isEmpty || imagens.isEmpty) {
 
 Enquanto o JSON não foi carregado, o aplicativo apresenta o indicador circular vermelho. Isso evita tentar acessar informações que ainda não estão disponíveis.
 
-# Seleção das curiosidades
+### Seleção das curiosidades
 final txtConteudo = conteudo[2];
 
 
 No JSON, os três objetos da lista conteudo são organizados da seguinte maneira: índice 0 corresponde à Ficha técnica, índice 1 ao Elenco e índice 2 às Curiosidades. Por isso, conteudo[2] é utilizado para obter o conteúdo da seção de curiosidades.
 
-# Estrutura visual da página
+### Estrutura visual da página
 return Scaffold(
   backgroundColor: const Color(0xFF1A1A1A),
   appBar: AppBar(
@@ -586,7 +586,7 @@ return Scaffold(
 
 A estrutura segue o mesmo padrão visual das demais páginas: Scaffold como estrutura principal, AppBar como barra superior, SingleChildScrollView para permitir rolagem e Column para organizar os elementos verticalmente.
 
-# Título das curiosidades
+### Título das curiosidades
 Text(
   txtConteudo['titulo'],
   style: const TextStyle(
@@ -599,7 +599,7 @@ Text(
 
 O título é obtido diretamente do JSON através de txtConteudo['titulo']. Nesse caso, o resultado é "Curiosidades". O texto é apresentado em branco, com tamanho 30 e negrito.
 
-# Cartão das curiosidades
+### Cartão das curiosidades
 Container(
   width: double.infinity,
   padding: const EdgeInsets.all(12),
@@ -635,7 +635,7 @@ O arquivo midias.json funciona como uma fonte de dados para o aplicativo. Sua es
 
 O JSON possui uma lista principal contendo um objeto, e esse objeto possui duas propriedades principais: imagens e conteudo.
 
-Array imagens
+### Array imagens
 "imagens": [
     {
         "endereco": "assets/filme.jpg",
@@ -654,7 +654,7 @@ O array imagens armazena as informações relacionadas às imagens utilizadas no
 
 No projeto, o campo endereco é utilizado pelo Image.asset() para carregar as imagens locais.
 
-# Imagens locais
+### Imagens locais
 "endereco": "assets/filme.jpg"
 
 
@@ -670,7 +670,7 @@ Image.network(image)
 
 Image.asset é apropriado para arquivos que fazem parte do próprio aplicativo.
 
-# Legenda dos personagens
+### Legenda dos personagens
 "legenda": "Chapeuzinho Vermelho Puckett - Mabel Cezar/Roberta Di Angellis"
 
 
@@ -681,7 +681,7 @@ texto: personagem['legenda']
 
 Assim, cada personagem recebe automaticamente sua própria descrição.
 
-# Array conteudo
+### Array conteudo
 "conteudo": [
     {
         "titulo": "Ficha técnica",
@@ -706,7 +706,7 @@ O aplicativo começa pelo main.dart, que abre a página inicial. Nela, o usuári
 
 O widget personalizado Secao organiza a apresentação de imagem + texto, evitando a necessidade de repetir a mesma estrutura de código em diferentes partes do aplicativo.
 
-# Resumo dos principais elementos utilizados
+### Resumo dos principais elementos utilizados
 Elemento:	Como foi utilizado no projeto <br>
 MaterialApp:	Estrutura principal do aplicativo <br>
 Scaffold:	Estrutura das páginas <br>

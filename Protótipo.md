@@ -1,9 +1,10 @@
 ### Análise do projeto Flutter — Deu a Louca na Chapeuzinho
 # Arquivo principal — main.dart
-Importações
-import 'package:flutter/material.dart';
-import 'package:trabalho_chapeuzinho/filme.dart';
-import 'package:trabalho_chapeuzinho/curiosidades.dart';
+
+### Importações
+import 'package:flutter/material.dart'; <br>
+import 'package:trabalho_chapeuzinho/filme.dart'; <br>
+import 'package:trabalho_chapeuzinho/curiosidades.dart'; <br>
 
 
 package:flutter/material.dart importa os componentes visuais e funcionais do Flutter, como Scaffold, AppBar, Text, Column, Row, ElevatedButton e Colors. filme.dart importa a classe Filme, responsável pela página com as informações do filme e o elenco, enquanto curiosidades.dart importa a classe Curiosidades, responsável pela página de curiosidades. Dessa forma, a página inicial consegue navegar para as outras duas páginas.
@@ -174,10 +175,10 @@ Nesse caso, o usuário é direcionado para a página Curiosidades.
 
 <img width="1917" height="908" alt="Captura de tela 2026-09-03 235522" src="https://github.com/user-attachments/assets/18a81dd6-6712-4491-a201-5cd0365c28d9" />
 
-Importações
-import 'dart:convert';
-import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
+### Importações
+import 'dart:convert'; <br>
+import 'package:flutter/material.dart'; <br>
+import 'package:flutter/services.dart'; <br>
 import 'package:trabalho_chapeuzinho/secao.dart';
 
 
@@ -403,7 +404,8 @@ Cada personagem é apresentado dentro de um Container. Center centraliza o bloco
 A imagem é obtida através de personagem['endereco'], enquanto a descrição é obtida por personagem['legenda'].
 
 ## Widget personalizado — Secao (Seção)
-Importação
+
+###Importação
 import 'package:flutter/material.dart';
 
 
@@ -492,10 +494,10 @@ O segundo Expanded reserva a outra parte do espaço para o texto. Como ambos pos
 
 <img width="1917" height="911" alt="Captura de tela 2026-09-03 235533" src="https://github.com/user-attachments/assets/6b112310-b644-4912-a1cf-c28b0ca93de7" />
 
-Importações
-import 'dart:convert';
-import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
+### Importações
+import 'dart:convert'; <br>
+import 'package:flutter/material.dart'; <br>
+import 'package:flutter/services.dart'; <br>
 import 'package:trabalho_chapeuzinho/secao.dart';
 
 
